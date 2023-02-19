@@ -231,3 +231,7 @@
 
 ### Результат:
 Открыт экран с информацией о приложении
+
+# Макет
+
+![Макет пользовательского интерфейса](https://github.com/moevm/adfmp1h23-booking/blob/main/mockup/mockup.jpg)
